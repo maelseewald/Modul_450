@@ -13,11 +13,20 @@ public class Bankkonto {
     private double kontostand = 0;
 
     public void einzahlen(double betrag) {
+        if (betrag <= 0) {
+            throw new IllegalArgumentException("Betrag muss grösser als 0 sein");
+        }
         kontostand = kontostand + betrag;
     }
 
     public void abheben(double betrag) {
-        kontostand = kontostand + betrag;
+        if (betrag <= 0) {
+            throw new IllegalArgumentException("Betrag muss grösser als 0 sein");
+        }
+        if (betrag > kontostand) {
+            throw new IllegalStateException("Nicht genug Geld auf dem Konto");
+        }
+        kontostand = kontostand - betrag;
     }
 
     public double getKontostand() {
