@@ -6,8 +6,14 @@
         <sourceOutputDir name="target/generated-sources/annotations" />
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
+        <module name="exam" />
         <module name="bank-software" />
       </profile>
     </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="Auftrag1" target="17" />
+      <module name="my-app" target="1.8" />
+      <module name="my-app (1)" target="1.6" />
+    </bytecodeTargetLevel>
   </component>
 </project>
