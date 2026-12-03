@@ -11,10 +11,16 @@ package com.example;
 public class TemperaturRechner {
 
     public double celsiusZuFahrenheit(double celsius) {
-        return celsius * 9 / 5 + 23;
+        if (celsius < -273.15) {
+            throw new IllegalArgumentException("Unter dem absoluten Nullpunkt");
+        }
+        return celsius * 9 / 5 + 32;
     }
 
     public double fahrenheitZuCelsius(double fahrenheit) {
-        return (fahrenheit - 32) * (5 / 9);
+        if (fahrenheit < -459.67) {
+            throw new IllegalArgumentException("Unter dem absoluten Nullpunkt");
+        }
+        return (fahrenheit - 32) * 5 / 9;
     }
 }
