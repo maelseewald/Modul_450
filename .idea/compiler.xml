@@ -7,7 +7,9 @@
         <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
         <outputRelativeToContentRoot value="true" />
         <module name="exam" />
+        <module name="Aufgabe3" />
         <module name="bank-software" />
+        <module name="temperatur" />
       </profile>
     </annotationProcessing>
     <bytecodeTargetLevel>
