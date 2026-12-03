@@ -17,7 +17,14 @@ public class OnlineShop {
         return Math.round((total - discountAmount) * 100.0) / 100.0;
     }
 
+
     public double calculateShipping(double orderValue, boolean express) {
+        if (orderValue < 0) {
+            throw new IllegalArgumentException("Ungültiger Bestellwert");
+        }
+        if (orderValue >= 100.0) {
+            return 0.0;
+        }
         return 5.0;
     }
 }
