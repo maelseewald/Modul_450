@@ -1,0 +1,9 @@
+# Maven Build-Ausgabe (in allen Unterprojekten)
+target/
+
+# IntelliJ IDEA Projektdateien
+.idea/
+*.iml
+
+# macOS
+.DS_Store
