@@ -6,10 +6,13 @@ import java.util.Comparator;
 
 public class AddressComparator implements Comparator<Address> {
 
+    private static final Comparator<Address> COMPARATOR = Comparator
+            .comparing(Address::getLastname, Comparator.nullsLast(String.CASE_INSENSITIVE_ORDER))
+            .thenComparing(Address::getFirstname, Comparator.nullsLast(String.CASE_INSENSITIVE_ORDER));
+
     @Override
     public int compare(Address a1, Address a2) {
-        // Wrong implementation, please change me
-        return -1;
+        return COMPARATOR.compare(a1, a2);
     }
 
 }
