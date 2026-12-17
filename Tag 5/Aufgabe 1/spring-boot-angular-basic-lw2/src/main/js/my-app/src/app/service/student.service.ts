@@ -9,7 +9,7 @@ export class StudentService {
   private studentUrl: string;
 
   constructor(private http: HttpClient) {
-    this.studentUrl = 'http://localhost:8081/students';
+    this.studentUrl = 'http://localhost:8082/students';
   }
 
   public findAll(): Observable<Student[]> {
